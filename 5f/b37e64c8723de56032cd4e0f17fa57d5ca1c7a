@@ -1,0 +1,39 @@
+"Project Files/Source/ChannelMaster/ChannelMaster.vcxproj"
+  s_4684689be2f201::t_b0e7d044e564f2 221
+"Project Files/Source/ChannelMaster/ChannelMaster.vcxproj.filters"
+  s_4684689be2f201::t_3ae40030487927 75-77
+"Project Files/Source/ChannelMaster/hl2_i2c.h"
+  s_4684689be2f201::t_76215392b5dd8e 1-422
+"Project Files/Source/ChannelMaster/netInterface.c"
+  s_4684689be2f201::t_291195331bba79 1479-1480,1482-1484,1494-1495,1497-1499,1509-1510,1512-1514,1516-1517,1519-1522,1524-1525,1527-1529,1534-1535,1537-1538,1540-1548,1550-1551,1554-1557,1559-1567,1602,1720,1769
+"Project Files/Source/ChannelMaster/network.h"
+  s_4684689be2f201::t_28a2a5f9b71ed0 37,108,117
+"Project Files/Source/Console/HPSDR/NetworkIOImports.cs"
+  s_4684689be2f201::t_3d6c37428e2bca 406-415
+"Project Files/Source/Console/setup.cs"
+  s_ca2d5677633c27::t_a69f380ba354f0 21574,21576,21580,21582-21586,21588-21591,21594,21596-21609,30215,30217,30223,30225-30229,30234,30236,30241-30247
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5fb37e64c8723de56032cd4e0f17fa57d5ca1c7a",
+  "prompts": {},
+  "sessions": {
+    "s_4684689be2f201": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4ea13e4d-d0c1-4f28-9233-c7f2ec794d9f",
+        "model": "unknown"
+      },
+      "human_author": "Reid Scott Campbell <reidscottcampbell@gmail.com>"
+    },
+    "s_ca2d5677633c27": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a6a9b4ce-ef79-444e-ae1c-5c7fda0f96ac",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Reid Scott Campbell <reidscottcampbell@gmail.com>"
+    }
+  }
+}

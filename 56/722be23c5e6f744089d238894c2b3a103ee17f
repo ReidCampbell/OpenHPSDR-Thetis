@@ -1,0 +1,25 @@
+"Project Files/Source/ChannelMaster/netInterface.c"
+  s_4684689be2f201::t_eb903ca16c463d 1492,1578-1579,1584-1591
+"Project Files/Source/ChannelMaster/networkproto1.c"
+  s_4684689be2f201::t_08295ae65a8ab3 485-486,489,498-499
+"Project Files/Source/Console/HPSDR/IoBoardHl2.cs"
+  s_4684689be2f201::t_1981665332d228 129,131,135,139,148,152
+"Project Files/Source/Console/console.cs"
+  s_4684689be2f201::t_8e30fd1e4abf88 25864-25865,25867
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "56722be23c5e6f744089d238894c2b3a103ee17f",
+  "prompts": {},
+  "sessions": {
+    "s_4684689be2f201": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4ea13e4d-d0c1-4f28-9233-c7f2ec794d9f",
+        "model": "unknown"
+      },
+      "human_author": "Reid Scott Campbell <reidscottcampbell@gmail.com>"
+    }
+  }
+}

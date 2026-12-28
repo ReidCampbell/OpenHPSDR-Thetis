@@ -1,0 +1,44 @@
+"Project Files/Source/Console/setup.cs"
+  s_fd1a7f19d4395b::t_166e640c6f211c 21560-21613,21628-21629,21631,21675-21677,21679,21681,21683-21688,21690,21811,21813,21815-21820,21822-21829,21831-21838,21841-21844,30242,30244-30246,30252,30260-30268
+"Project Files/Source/Console/console.cs"
+  s_fd1a7f19d4395b::t_166e640c6f211c 25695-25735,25737-25758,25894-25965,25977,25981-25983,26006,26025-26027,26035-26036,26057-26060,26067-26069,26087-26089,26104
+"Project Files/Source/ChannelMaster/network.h"
+  s_fd1a7f19d4395b::t_166e640c6f211c 37,47,111,120
+"Project Files/Source/Console/HPSDR/NetworkIOImports.cs"
+  s_fd1a7f19d4395b::t_166e640c6f211c 405-417
+"Project Files/Source/ChannelMaster/hl2_i2c.h"
+  s_fd1a7f19d4395b::t_166e640c6f211c 1-117
+"Project Files/Source/ChannelMaster/ChannelMaster.vcxproj"
+  s_fd1a7f19d4395b::t_166e640c6f211c 221,252
+"Project Files/Source/ChannelMaster/networkproto1.c"
+  s_fd1a7f19d4395b::t_166e640c6f211c 485-487,868,894-896,898
+"Project Files/Source/ChannelMaster/ChannelMaster.vcxproj.filters"
+  s_fd1a7f19d4395b::t_166e640c6f211c 105-107,197
+  s_fd1a7f19d4395b::t_bd4be5747525c9 198-199
+"Project Files/Source/ChannelMaster/tests/test_hl2_i2c.c"
+  s_fd1a7f19d4395b::t_166e640c6f211c 1-1057
+"Project Files/Source/ChannelMaster/hl2_i2c.c"
+  s_fd1a7f19d4395b::t_166e640c6f211c 1-506
+"Project Files/Source/ChannelMaster/netInterface.c"
+  s_fd1a7f19d4395b::t_166e640c6f211c 53-57,118-124,1485-1486,1490-1491,1493-1495,1497-1498,1500-1503,1505-1506,1508-1510,1515-1516,1520-1521,1523-1525,1527-1528,1530-1533,1535-1536,1538-1540,1542-1555,1560-1561,1565-1566,1568-1570,1572-1573,1575-1578,1580-1581,1583-1585,1593,1595-1596,1598-1600,1637,1755,1814
+"Project Files/Source/Console/HPSDR/IoBoardHl2.cs"
+  s_fd1a7f19d4395b::t_431a4eb47442df 136,157,174
+  s_fd1a7f19d4395b::t_166e640c6f211c 91,94,133,135,138-139,141-155,158,164-165,167-173,176-178,180,182-204,206-207,213-229,232-235,240-243,245
+  s_fd1a7f19d4395b::t_c316de8bad5824 156
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3286d1bccdb055ff88bf17b4391c277f4d5471f1",
+  "prompts": {},
+  "sessions": {
+    "s_fd1a7f19d4395b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b3ee2f31-6903-4687-8f28-8e735277ecd3",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Reid Scott Campbell <reidscottcampbell@gmail.com>"
+    }
+  }
+}

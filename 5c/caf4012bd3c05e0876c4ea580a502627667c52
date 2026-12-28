@@ -1,0 +1,19 @@
+"Project Files/Source/Console/console.cs"
+  s_fd1a7f19d4395b::t_c2ddcd8d9418dc 25699-25700
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5ccaf4012bd3c05e0876c4ea580a502627667c52",
+  "prompts": {},
+  "sessions": {
+    "s_fd1a7f19d4395b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b3ee2f31-6903-4687-8f28-8e735277ecd3",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Reid Scott Campbell <reidscottcampbell@gmail.com>"
+    }
+  }
+}
